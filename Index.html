@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title></title>
+	<meta charset="utf-8">
+
+<link href="https://fonts.googleapis.com/css?family=Pacifico" rel="stylesheet">
+<style type="text/css">
+	
+body{
+	background:#000;
+	text-align: center;
+	margin-top:140px;
+    background-attachment: fixed;
+	background-position: center center;
+	background-repeat: no-repeat;
+	background-size: cover;
+		}
+
+.miniatura{
+	cursor:pointer;
+}
+
+.miniatura:hover{
+	opacity:.5;
+}
+
+p{
+	color:white;
+
+}
+
+h1{
+	color:white;
+	font-size: 5em;
+	font-family: 'Pacifico', cursive;
+}
+.screen{
+    border: 3px solid #fff;
+	box-shadow: 0 4px 20px rgba(0,0,0,0.5);
+	margin: 20px;
+		}
+
+.container-min{
+	margin-top: 30px;
+		}
+
+</style>
+</head>
+<body>
+
+<h1>Galería</h1>
+<p class="titulo">Primera imagen</p>
+<div>
+	<img class="screen" src="mario.jpg" width="400px" alt="Imagen principal">
+</div>
+
+<div class="container-min">
+	<img class="miniatura" name="Primera imagen" src="mario.jpg" width="100px" >
+	<img class="miniatura" name="Segunda imagen" src="mario2.jpg" width="100px">
+	<img class="miniatura" name="Tercera imagen" src="mario3.jpg" width="100px">
+	<img class="miniatura" name="Cuarta imagen" src="mario4.jpg" width="100px">
+</div>
+
+
+<script src="./app.js"></script>
+</body>
+</html>
